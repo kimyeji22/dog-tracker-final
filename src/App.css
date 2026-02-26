@@ -1,0 +1,79 @@
+/* 기존 내용을 다 지우고 아래 코드를 붙여넣으세요 */
+body {
+  font-family: "Pretendard", sans-serif;
+  background-color: #fdf6e3;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+h1 {
+  color: #d4a373;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.dog-section {
+  background: #fefae0;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+.dog-name {
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: #8c6239;
+  margin-bottom: 15px;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex-grow: 1;
+  padding: 10px;
+  border: 2px solid #eed7a1;
+  border-radius: 10px;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  background: #d4a373;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.history {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #555;
+  border-top: 2px dashed #eed7a1;
+  padding-top: 15px;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0e6d2;
+}
